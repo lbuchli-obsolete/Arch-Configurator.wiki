@@ -51,6 +51,8 @@ Use `Arrow_Keys` to expand current window into any direction
 Note: Use a number before any command to use it multiple times
 (e.g. `2w` to go forward two words)
 
+Also, one can usually combine commands (e.g. `0y$` would also copy a line, `di[` would delete everything in selected [])
+
 #### Navigation
 
 ##### In Line Navigation
