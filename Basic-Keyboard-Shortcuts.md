@@ -2,6 +2,8 @@
 
 Keyboard shortcuts are an essential part of my configuration. This makes it harder for beginners, but way faster for everyone else.
 
+Please note that this list of shortcuts is by no means complete and is only meant for basic usage.
+
 ## i3 (Window Manager)
 
 The Mod key is the Windows key per default but you can change it.
@@ -91,4 +93,50 @@ Note: Alternatively to `hjkl` you can use the arrow keys for navigation
 
 `gg` to go to beginning of document
 
-`Shift+g` to go to end of document 
+`Shift+g` to go to end of document
+
+`XShift+g` to go to line X of document
+
+##### Searching
+
+`/X` to search after term X
+
+`n` to go to next search result
+
+#### Editing
+
+`i` to go to insert mode
+
+`Shift+a` to go to insert mode at end of line
+
+`dd` to delete the current line
+
+`dw` to delete a word
+
+`rX` to replace a character  with the character X
+
+`R` to enter replace mode
+
+`cw` to change a word (delete it and go to insert mode)
+
+`ciX` to change all text enclosed by X (usually parenthesis)
+
+`v` to enter visual mode
+
+`Shift+v` to enter visual line mode
+
+`Ctrl+v` to enter visual block mode
+
+##### Copying and Pasting
+
+Note: All text you deleted gets automatically sent to your clipboard
+
+`y` (yank) to copy a line
+
+`yX` to copy X lines
+
+`yw` to copy a word
+
+`y$` to copy up to end of line
+
+`p` to paste clipboard
