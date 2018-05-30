@@ -38,6 +38,8 @@ Use `Arrow_Keys` to expand current window into any direction
 
 `Escape` or `Enter` to quit out of modes
 
+`Mod+Shift+r` to reload i3 (also changes wallpaper)
+
 ## Neovim (Texteditor)
 
 (`nvim` in a terminal to start it)
