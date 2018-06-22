@@ -157,6 +157,20 @@ Note: All text you deleted gets automatically sent to your clipboard
 
 `m` to open a menu with available actions for the current node
 
+### Vim commands
+
+`:` to enter a vim command
+
+`:w` to write the current file
+
+`:q` to quit
+
+`:q!` to force quit (even when you haven't saved the file)
+
+`:wq` to write and quit
+
+`:!X` to execute X as a shell command and display the output
+
 ## Termite (Terminal)
 
 ### Navigation
