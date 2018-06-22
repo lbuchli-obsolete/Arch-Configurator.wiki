@@ -40,6 +40,8 @@ Use `Arrow_Keys` to expand current window into any direction
 
 `Mod+Shift+r` to reload i3 (also changes wallpaper)
 
+`Mod+Shift+f` to open file browser (Ranger)
+
 ## Neovim (Texteditor)
 
 (`nvim` in a terminal to start it)
@@ -145,6 +147,16 @@ Note: All text you deleted gets automatically sent to your clipboard
 
 `p` to paste clipboard
 
+### NERDTree (File tree in nvim)
+
+`u` to go up a directory
+
+`o` to open a folder or select a file
+
+`Shift+o` to open a folder recursively
+
+`m` to open a menu with available actions for the current node
+
 ## Termite (Terminal)
 
 ### Navigation
@@ -168,3 +180,111 @@ Note: All text you deleted gets automatically sent to your clipboard
 `Ctrl+r` to search through command history in reverse
 
 `Ctrl+g` to cancel the search and continue typing
+
+## Ranger (File Manager)
+
+These shortcuts have much in common with the nvim shortcuts.
+
+(Source: [DigitalOcean](https://www.digitalocean.com/community/tutorials/installing-and-using-ranger-a-terminal-file-manager-on-a-ubuntu-vps))
+
+### Navigation
+
+`j` to move down a file
+
+`k` to move up a file
+
+`h` to move to parent directory
+
+`gg` to go to top of the list
+
+`Shift+g` to go to bottom of list
+
+`Ctrl+f` to go down (forward) a page
+
+`Ctrl+b` to go up (back) a page
+
+`Shift+j` to go down half a page
+
+`Shift+k` to go up half a page
+
+`Shift+h` to go back through navigation history
+
+`Shift+l` to go forward through navigation history
+
+`gh` to go to home directory
+
+`gr` to go to root directory
+
+#### Search
+
+`/` to search for files
+
+`n` to go to next match
+
+`Shift+n` to go to previous match
+
+### File Management
+
+`i` to display a file
+
+`Shift+i` to open a file
+
+`r` to choose which program to open file with
+
+`z` to change settings
+
+`zh` to show/hide hidden files
+
+`Space` to select current file
+
+`t` to tag current file
+
+`cw` to rename current file
+
+`yy` to copy the current file
+
+`dd` to cut current file
+
+`Delete` to delete the current file
+
+### Tabs
+
+`Ctrl+n` to open a new tab
+
+`Ctrl+w` to close current tab
+
+`Tab` to go to next tab
+
+`Shift+Tab` to go to previous tab
+
+### Command Interface
+
+`:` to enter a ranger command
+
+`!` to enter a shell command
+
+#### Ranger commands
+
+`chmod` to change file permissions
+
+#### Placeholders
+
+Placeholders can be used in commands instead of typing in the selection manually.
+
+`%f` for the current file
+
+`%d` for the current directory
+
+`%s` for selected files
+
+`%t` for tagged files
+
+### Other
+
+`Q` to quit
+
+`R` to reload the current directory
+
+`?` for help
+
+`du` to measure disk usage of the current directory
