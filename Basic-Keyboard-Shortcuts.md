@@ -144,3 +144,27 @@ Note: All text you deleted gets automatically sent to your clipboard
 `y$` to copy up to end of line
 
 `p` to paste clipboard
+
+## Termite (Terminal)
+
+### Navigation
+
+`Ctrl+e` to go to end of line
+
+`Ctrl+a` to go to beginning of line
+
+`Alt+f` to go forward a word
+
+`Alt+b` to go back a word
+
+### Other
+
+`Ctrl+c` to cancel an active command
+
+`Ctrl+d` to log out the current session
+
+`Ctrl+l` to clear the screen
+
+`Ctrl+r` to search through command history in reverse
+
+`Ctrl+g` to cancel the search and continue typing
